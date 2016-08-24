@@ -27,9 +27,11 @@ $( '.mytarget' ).scrollto({
 ### Options
 **speed** (int)  
 Optional. Duration of scrolling
+Default: 1000
 
 **easing** (string)  
 Optional. Scroll effect
+Default: Swing
 
 **onScrollStart** (function)  
 Optional. Callback function, called when scrolling starts
