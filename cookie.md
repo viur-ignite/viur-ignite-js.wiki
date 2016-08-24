@@ -1,6 +1,6 @@
 Handle cookies very easy with the `cookie` namespace
 
-```
+```js
 cookie.writeCookie (name, value, expires, path, domain)
 ```
 
@@ -22,7 +22,7 @@ Optional. Tells the browser to which domain the cookie should be sent
 
 ***
 
-```
+```js
 cookie.getCookie (name)
 ```
 
@@ -32,7 +32,7 @@ Representing the name of the desired cookie
 
 ***
 
-```
+```js
 cookie.deleteCookie (name)
 ```
 
