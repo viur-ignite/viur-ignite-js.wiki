@@ -4,9 +4,9 @@ Handle cookies very easy with the `cookie` namespace
 
 
 ## Index
-- [cookie.writeCookie](#cookie.writeCookie) - create or update a cookie
-- [cookie.getCookie](cookie.getCookie) - get the value of a cookie
-- [cookie.deleteCookie](cookie.deleteCookie) - delete a cookie
+- [cookie.writeCookie](#cookiewritecookie) - create or update a cookie
+- [cookie.getCookie](#cookiegetcookie) - get the value of a cookie
+- [cookie.deleteCookie](#cookiedeletecookie) - delete a cookie
 
 
 ## cookie.writeCookie
