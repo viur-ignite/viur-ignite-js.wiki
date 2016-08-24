@@ -1,5 +1,3 @@
-# Cookie
-
 Handle cookies very easy with the `cookie` namespace
 
 
