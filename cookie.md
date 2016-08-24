@@ -22,7 +22,7 @@ Representing the name of the cookie
 **value** (string)  
 Representing the value of the cookie
 
-**expires** (string)  
+**expires** (int)  
 Optional. Representing the expiration date in days of the cookie (e.g. 7 means in one week)
 
 **path** (string)  
